@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelGo - Explore the World</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">Travel<span>Go</span></div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="small-title">EXPLORE THE WORLD</p>
+
+            <h1>
+                Discover Your
+                <span>Next Adventure</span>
+            </h1>
+
+            <p class="hero-text">
+                Explore beautiful destinations, create unforgettable
+                memories and discover the world with TravelGo.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#destinations" class="btn primary">
+                    Explore Now
+                </a>
+
+                <a href="#about" class="btn secondary">
+                    Learn More
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Destinations -->
+    <section class="destinations" id="destinations">
+
+        <div class="section-heading">
+            <p>POPULAR PLACES</p>
+            <h2>Explore Destinations</h2>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="card-image beach"></div>
+
+                <div class="card-content">
+                    <h3>Goa</h3>
+                    <p>
+                        Enjoy beautiful beaches, sunsets and
+                        unforgettable adventures.
+                    </p>
+                    <button onclick="showMessage('Goa')">
+                        Explore
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <div class="card-image mountain"></div>
+
+                <div class="card-content">
+                    <h3>Manali</h3>
+                    <p>
+                        Experience mountains, nature and
+                        exciting adventures.
+                    </p>
+                    <button onclick="showMessage('Manali')">
+                        Explore
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <div class="card-image city"></div>
+
+                <div class="card-content">
+                    <h3>Jaipur</h3>
+                    <p>
+                        Discover royal culture, forts and
+                        historical places.
+                    </p>
+                    <button onclick="showMessage('Jaipur')">
+                        Explore
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+    <section class="about" id="about">
+
+        <div class="about-content">
+
+            <p class="small-title">WHY TRAVELGO?</p>
+
+            <h2>Travel Made Simple</h2>
+
+            <p>
+                TravelGo helps you discover amazing places and
+                plan memorable journeys easily. Our responsive
+                design provides a smooth experience on mobile,
+                tablet and desktop devices.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+
+        <div class="section-heading">
+            <p>GET IN TOUCH</p>
+            <h2>Contact Us</h2>
+        </div>
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                required
+            >
+
+            <textarea
+                id="message"
+                placeholder="Your Message"
+                required
+            ></textarea>
+
+            <button type="submit" class="btn primary">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="logo">Travel<span>Go</span></div>
+
+        <p>
+            © 2026 TravelGo. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
